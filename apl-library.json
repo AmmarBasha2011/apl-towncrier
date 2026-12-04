@@ -1,0 +1,20 @@
+{
+  "name": "towncrier",
+  "package": "towncrier",
+  "version": "1.0.0",
+  "title": "مكتبة towncrier — مكتبة towncrier للغة APL للغة APL",
+  "description": "مكتبة towncrier للغة APL. كلمات عربية للغة APL تلف حزمة towncrier.",
+  "entry": "towncrier_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "towncrier"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "towncrier"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-towncrier"
+}
