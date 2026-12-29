@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة towncrier للغة APL
 
 مكتبة towncrier للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `towncrier`.
